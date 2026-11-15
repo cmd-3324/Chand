@@ -1,7 +1,6 @@
+encryptionsalt: v1:CreEoL8lkGY=:v1:QepQkk5+SOOrWQbk:OPgRqVUqU+GlK6UYv9rDhegM/tpjhw==
 config:
-  gcp:project: demo
-  gcp:region: us-central1
-  pulumi_dir:appPath: app
-  pulumi_dir:errorDocument: error.html
-  pulumi_dir:indexDocument: index.html
-  pulumi_dir:sitePath: www
+  chand_:wslPassword:
+    secure: v1:6hkkaP4kAexft6sY:H4hs6/nDsvecD54GY5QfRdXtJD7KdIZbGPF+
+  chand_:2fa:
+    secure: v1:r5umE2++XVCCCIF0:C8RD8YzvgMBzTx9NcF1WevL4mMX5vzHZ+JcL8agoQs7u

@@ -1,5 +1,5 @@
-name: pulumi_dir
-description: A Python program to deploy a serverless application on Google Cloud
+name: chand_
+description: A minimal Python Pulumi program
 runtime:
   name: python
   options:
@@ -7,4 +7,4 @@ runtime:
 config:
   pulumi:tags:
     value:
-      pulumi:template: serverless-gcp-python
+      pulumi:template: python
