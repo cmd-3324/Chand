@@ -14,3 +14,7 @@ outputs/
 # Local uv cache/work dirs used when the system drive is full
 .uv-cache/
 .uv-tmp/
+.claude/
+CLAUDE.md
+AGENTS.md
+infra/deploy.sh

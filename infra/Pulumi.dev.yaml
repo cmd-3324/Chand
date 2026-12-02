@@ -4,3 +4,4 @@ config:
     secure: v1:6hkkaP4kAexft6sY:H4hs6/nDsvecD54GY5QfRdXtJD7KdIZbGPF+
   chand_:2fa:
     secure: v1:r5umE2++XVCCCIF0:C8RD8YzvgMBzTx9NcF1WevL4mMX5vzHZ+JcL8agoQs7u
+  chand_:wslHost: 172.23.144.189
